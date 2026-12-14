@@ -1,0 +1,155 @@
+.C {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 36px;
+    padding: 40px ;
+}
+
+
+.contact {
+    flex: 1;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    padding-left: 0;
+    font-size: 32px;
+}
+
+.contact p {
+    margin: 15px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact i {
+    color: #3b507d;
+    width: 20px;
+}
+
+
+.form {
+    flex: 1;
+}
+
+.form form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Name and email in one row */
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form input {
+    flex: 1;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+}
+
+/* Message box */
+.form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    box-sizing: border-box;
+    resize: vertical;
+}
+
+/* Send button */
+.form button {
+    width: 100%;
+    background-color: #3b507d;
+    padding: 12px;
+    text-align: center;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    height: 45px;
+}
+
+.form button:hover {
+    background-color: #293c63;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+    .C {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .input-row {
+        flex-direction: column;
+    }
+}
+
+
+
+
+/* 
+/* h2{
+  margin-top: 25px;
+  padding-left: 13px;
+}
+.contact{
+    padding-left: 30px;
+}
+.contact i{
+    margin: 13px;
+}
+.form{
+    margin-top: 13px;
+    padding-left: 80px;
+    gap: 10px;
+}
+.C{
+    padding: 30px ;
+    display: flex;
+    justify-content: space-between;
+    gap: 750px;
+}
+.input-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form input{
+  
+    padding: 16px;
+    margin: 13px;
+    border-radius: 7px;
+    height: 20px;
+   
+}
+.form textarea{
+    padding: 13px;
+    margin: 13px;
+    margin-top: 7px;
+    width: 420px;
+
+}
+.form button{
+     background-color:#3b507d;
+    padding: 10px;
+     margin: 20px; 
+    text-align: center;
+   padding-right: 350px; 
+     align-items: center; 
+    margin-top: 10px;
+    height: 45px;
+    border-radius: 11px;
+    color:white;
+    width: 450px;
+} 

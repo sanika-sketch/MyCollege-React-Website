@@ -1,0 +1,29 @@
+#Services{
+    background-color: #beb7a7;
+    text-align: center;
+    align-items: center;
+ 
+}
+.container{
+    display: flex;
+    gap: 60px;
+    justify-content: space-between;
+}
+.card{
+    
+    margin: 50px;
+    background-color:#f5f4f0 ;
+    padding: 20px;
+    border-radius: 11px;
+    
+}
+#Services h2{
+    text-align: center;
+    margin-bottom: 15px;
+}
+#Services p{
+    text-align: center;
+}
+.card h4{
+    margin-bottom: 12px;
+}
